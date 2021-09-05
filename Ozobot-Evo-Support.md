@@ -9,3 +9,8 @@
 * Reporter of State:  Reports some internal state (stored locally)
 * Reporter of remote state (blocking):  Requests state and blocks until the state is received
   
+
+<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+<div class="mermaid">
+        graph TD A[Client] --> B[Load Balancer] B --> C[Server01] B --> D[Server02]
+</div>
